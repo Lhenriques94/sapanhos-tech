@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+
+  --sap-bg: #050509;
+  --sap-surface: #0B0B10;
+  --sap-foreground: #F5F5F6;
+  --sap-muted: #8C8E95;
+  --sap-border: #272733;
+  --sap-gold: #CBAF7F;
+  --sap-accent: #0A3B4A;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --sap-bg: #F7F7FA;
+  --sap-surface: #FFFFFF;
+  --sap-foreground: #14141A;
+  --sap-muted: #4A4A55;
+  --sap-border: #D7D7E2;
+  --sap-gold: #C09B5F;
+  --sap-accent: #0A3B4A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--sap-bg);
+  color: var(--sap-foreground);
+  font-family: var(--font-dm-sans), system-ui, -apple-system, BlinkMacSystemFont,
+    "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-cormorant), var(--font-dm-sans), system-ui, serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(203, 175, 127, 0.2);
+  color: #ffffff;
+}
+
+/* Animações suaves do hero */
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-fade {
+  animation: heroFadeUp 0.7s ease-out both;
+}
+
+.animate-hero-fade-delayed {
+  animation: heroFadeUp 0.9s ease-out both;
+}
